@@ -190,4 +190,5 @@ table.sct{width:100%;border-collapse:separate;border-spacing:0;background:#fff;b
 .rstep.r2 .rn{background:#f7941d}.rstep.r2 .rc{background:#f7941d;color:#fff}
 .rstep.r3 .rn{background:#f7c62f}.rstep.r3 .rc{background:#f7c62f;color:#1c1f24}
 .rstep.r4 .rn{background:#f6b8bc}.rstep.r4 .rc{background:#fbe0e2;color:#1c1f24}
+.rstep.r5 .rn{background:#b9c6f5}.rstep.r5 .rc{background:#dce3fb;color:#1c1f24}
 @media(max-width:700px){.rstep{grid-template-columns:80px 1fr}.rstep .rn{font-size:30px}}
